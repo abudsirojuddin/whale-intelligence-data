@@ -1,26 +1,26 @@
 {
-  "checkedAt": "2026-12-15T02:42:07.037574+00:00",
+  "checkedAt": "2026-12-15T22:26:28.994683+00:00",
   "liveBrokerExecutable": false,
   "source": "BINANCE_USDM_PUBLIC_WEBSOCKET",
   "secondsRequested": 255,
-  "next15mBoundaryMs": 1797302700000,
-  "secondsUntilBoundaryAtStart": 172.96,
+  "next15mBoundaryMs": 1797373800000,
+  "secondsUntilBoundaryAtStart": 211.01,
   "runCoversNext15mBoundary": true,
   "eventCounts": {
-    "received": 4403,
+    "received": 3253,
     "closed": 3,
-    "invalidOrOpen": 4400
+    "invalidOrOpen": 3250
   },
   "klineUpdatesByFrame": {
-    "ETHUSDT:15m": 565,
-    "ETHUSDT:4h": 564,
-    "ETHUSDT:1h": 564,
-    "BTCUSDT:4h": 635,
-    "BTCUSDT:1h": 635,
-    "BTCUSDT:15m": 636,
-    "SOLUSDT:15m": 268,
-    "SOLUSDT:4h": 268,
-    "SOLUSDT:1h": 268
+    "ETHUSDT:15m": 416,
+    "ETHUSDT:4h": 416,
+    "ETHUSDT:1h": 416,
+    "BTCUSDT:4h": 441,
+    "BTCUSDT:1h": 440,
+    "BTCUSDT:15m": 440,
+    "SOLUSDT:15m": 228,
+    "SOLUSDT:4h": 228,
+    "SOLUSDT:1h": 228
   },
   "finalEventsByFrame": {
     "BTCUSDT:15m": 1,
@@ -53,5 +53,5 @@
     "SOLUSDT"
   ],
   "status": "FINAL_15M_CANDLES_RECORDED",
-  "finishedAt": "2026-12-15T02:46:22.290317+00:00"
+  "finishedAt": "2026-12-15T22:30:44.446141+00:00"
 }
