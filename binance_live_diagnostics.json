@@ -1,28 +1,40 @@
 {
-  "checkedAt": "2026-12-31T03:03:18.052832+00:00",
+  "checkedAt": "2026-12-31T10:42:17.312455+00:00",
   "liveBrokerExecutable": false,
   "source": "BINANCE_USDM_PUBLIC_WEBSOCKET",
   "secondsRequested": 255,
-  "next15mBoundaryMs": 1798686900000,
-  "secondsUntilBoundaryAtStart": 701.95,
-  "runCoversNext15mBoundary": false,
+  "next15mBoundaryMs": 1798713900000,
+  "secondsUntilBoundaryAtStart": 162.69,
+  "runCoversNext15mBoundary": true,
   "eventCounts": {
-    "received": 0,
-    "closed": 0,
-    "invalidOrOpen": 0
+    "received": 5176,
+    "closed": 3,
+    "invalidOrOpen": 5173
   },
-  "klineUpdatesByFrame": {},
-  "finalEventsByFrame": {},
+  "klineUpdatesByFrame": {
+    "ETHUSDT:15m": 525,
+    "ETHUSDT:4h": 525,
+    "ETHUSDT:1h": 525,
+    "SOLUSDT:15m": 578,
+    "SOLUSDT:4h": 577,
+    "SOLUSDT:1h": 577,
+    "BTCUSDT:4h": 623,
+    "BTCUSDT:1h": 623,
+    "BTCUSDT:15m": 623
+  },
+  "finalEventsByFrame": {
+    "BTCUSDT:15m": 1,
+    "SOLUSDT:15m": 1,
+    "ETHUSDT:15m": 1
+  },
   "writes": {
     "APPENDED": 0,
-    "GAP_DETECTED": 0,
+    "GAP_DETECTED": 3,
     "DUPLICATE": 0,
     "CONFLICT": 0,
     "OLD_EVENT": 0
   },
-  "errors": [
-    "MISSED_15M_BOUNDARY_WINDOW"
-  ],
+  "errors": [],
   "quality": {
     "BTCUSDT:15m": "GAPPED",
     "BTCUSDT:1h": "WARMING_UP",
@@ -35,7 +47,11 @@
     "SOLUSDT:4h": "WARMING_UP"
   },
   "readyForTechnicalAnalysis": false,
-  "closed15mPairsAtTarget": [],
-  "status": "MISSED_SCHEDULE_WINDOW",
-  "finishedAt": "2026-12-31T03:03:18.052872+00:00"
+  "closed15mPairsAtTarget": [
+    "BTCUSDT",
+    "ETHUSDT",
+    "SOLUSDT"
+  ],
+  "status": "FINAL_15M_CANDLES_RECORDED",
+  "finishedAt": "2026-12-31T10:46:32.548461+00:00"
 }
