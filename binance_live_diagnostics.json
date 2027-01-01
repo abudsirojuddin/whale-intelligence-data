@@ -1,10 +1,10 @@
 {
-  "checkedAt": "2027-01-01T04:45:17.410012+00:00",
+  "checkedAt": "2027-01-01T13:19:29.831933+00:00",
   "liveBrokerExecutable": false,
   "source": "BINANCE_USDM_PUBLIC_WEBSOCKET",
   "secondsRequested": 255,
-  "next15mBoundaryMs": 1798779600000,
-  "secondsUntilBoundaryAtStart": 882.59,
+  "next15mBoundaryMs": 1798810200000,
+  "secondsUntilBoundaryAtStart": 630.17,
   "runCoversNext15mBoundary": false,
   "eventCounts": {
     "received": 0,
@@ -37,5 +37,5 @@
   "readyForTechnicalAnalysis": false,
   "closed15mPairsAtTarget": [],
   "status": "MISSED_SCHEDULE_WINDOW",
-  "finishedAt": "2027-01-01T04:45:17.410053+00:00"
+  "finishedAt": "2027-01-01T13:19:29.831985+00:00"
 }
